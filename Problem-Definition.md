@@ -1,5 +1,5 @@
-##  3.1 Question and Answer:-
-|Sl. No.| Question| Answer| Objective/Constraint/Function|
+##  3.1 QUESTION AND ANSWERS:-
+|SL. No.| Question| Answer| Objective/Constraint/Function|
 |-------|---------|-------|------------------------------|
 |1|Type of piggy bank?| Automatic, Child-friendly| Objective|
 |2|What to store?| Coins| Objective|
