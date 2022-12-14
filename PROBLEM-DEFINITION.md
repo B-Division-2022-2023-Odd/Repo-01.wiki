@@ -12,6 +12,7 @@
 |9|Do you need an indication while withdrawing/inserting coins?| Yes| Function|
 |10|How should be the exterior design?| Aesthetically Pleasing| Objective|
 |11|What should be the power source?|230 W| Constraint|
+|12|What should be the weight of the piggy bank?| Light weight and portable| Objective|
 
 ## 3.2 Identifying client's objectives:-
 |Sl. No.| Objective|
@@ -20,9 +21,10 @@
 |2| It should be interactive with the customers|
 |3| It should be cuboidal in shape|
 |4| It should be aesthetically pleasing|
+|5| It should be light weight and portable|
 
 ### Problem Definition Version 1:-
-Design an automatic and child-friendly piggy bank .It should be cuboidal in shape ,aesthetically pleasing and should be very interactive with the customers.
+Design an automatic and child-friendly piggy bank .It should be cuboidal in shape ,aesthetically pleasing and should be very interactive with the customers. The piggy bank should also be light in weight and portable so that children can carry it around with them.
 
 ## 3.3 Identifying Constraints:-
 |Sl.No.| Constraints|
@@ -33,7 +35,7 @@ Design an automatic and child-friendly piggy bank .It should be cuboidal in shap
 |4| The power source should be of 230 W|
 
 ### Problem Definition Version 2:-
-Design an automatic and child-friendly piggy bank .It should be cuboidal in shape,aesthetically pleasing and should be very interactive with the customers.The size of the piggy bank should be of 1ft x 1ft x 1ft dimension and it is for children of the age group 6-17.The budget for the project is less than Rs3000. The power source should be of 230 W.
+Design an automatic and child-friendly piggy bank .It should be cuboidal in shape,aesthetically pleasing and should be very interactive with the customers. The piggy bank should also be light in weight and portable so that children can carry it around with them. The size of the piggy bank should be of 1ft x 1ft x 1ft dimension and it is for children of the age group 6-17.The budget for the project is less than Rs3000. The power source should be of 230 W.
 
 ## 3.4 Identifying Functions:-
 |Sl. No.| Functions|
@@ -43,4 +45,4 @@ Design an automatic and child-friendly piggy bank .It should be cuboidal in shap
 |3| It should indicate the customer while he withdraws/inserts the coins| 
 
 ### Problem Definition version 3:-
-Design an automatic and child-friendly piggy bank . It should be cuboidal in shape, aesthetically pleasing and should be very interactive with the customers. The size of the piggy bank should be of 1ft x 1ft x 1ft dimension and it is for children of the age group 6-17.The budget for the project is less than Rs3000. The power source should be of 230 W. The piggy bank should store the coins and  should be able to lock itself for security and indicate the customer when he withdraws/inserts the coins. 
+Design an automatic and child-friendly piggy bank . It should be cuboidal in shape, aesthetically pleasing and should be very interactive with the customers. The piggy bank should also be light in weight and portable so that children can carry it around with them. The size of the piggy bank should be of 1ft x 1ft x 1ft dimension and it is for children of the age group 6-17.The budget for the project is less than Rs3000. The power source should be of 230 W. The piggy bank should store the coins and  should be able to lock itself for security and indicate the customer when he withdraws/inserts the coins.
