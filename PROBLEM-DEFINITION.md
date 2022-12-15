@@ -8,7 +8,7 @@
 |5|How should be the way of accepting coins?| A dog should accept the coins| Function|
 |6|What should be the shape of the piggy bank?| Cuboidal| Objective|
 |7|What is the targeted age group?|6-17|Constraint|
-|8|What is the Budget?|<3000| Constraint|
+|8|What is the Budget?|<Rs3000 | Constraint|
 |9|Do you need an indication while withdrawing/inserting coins?| Yes| Function|
 |10|How should be the exterior design?| Aesthetically Pleasing| Objective|
 |11|What should be the power source?|230 W| Constraint|
