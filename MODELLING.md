@@ -15,18 +15,18 @@
 # Bill of Materials
 |Sl No.|Part name|Material used|Description|Quantity required|
 |------|---------|-------------|-----------|------------------|
-|1.|Box side with top and base||||
-|2.|Hollow storage box||||
+|1.|Box side with top and base|Acrylic Sheet|160mm*200mm*200mm,Thickness-5mm|1|
+|2.|Hollow storage box|Acrylic Sheet|280mm*202mm*60mm,Thickness-6mm|1|
 |3.|For connecting parts:-|
-|   |L clamps||||
- |  |Hinges||||
- |  |Screws||||
- |  |Nuts and Washes||||
-|4.|Microcontroller||||
-|5.|Sensor||||
+|   |L clamps|-|0.5inches|8|
+ |  |Hinges|-|2 inches|1|
+ |  |Screws|-|Diameter=8mm,Length=20mm||
+ |  |Nuts and Washes|-|Diameter=8mm||
+|4.|Microcontroller|Arduino ATMEGA2560|-|1|
+|5.|Sensor|IR Sensor|-|1|
 |6.|Actuator||||
-|7.|LED Bulbs||||
-|8.|Buzzer||||
-|9.|Stand for DC Motor||||
-|10.|Breadboard||||
-|11.|Jumper wires||||
+|7.|LED Bulbs|-|Red colour|1|
+|8.|Buzzer|Piezo electronic buzzer|Diameter=38mm,Height=22mm|1|
+|9.|Stand for DC Motor|Acrylic sheet|50mm*80mm*60mm,Thickness=1.5mm|1|
+|10.|Breadboard|Plastic|3.3in*0.3in|1|
+|11.|Jumper wires|-|-|9|
