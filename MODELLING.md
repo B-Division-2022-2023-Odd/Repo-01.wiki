@@ -22,12 +22,11 @@
  |  |Hinges||||
  |  |Screws||||
  |  |Nuts and Washes||||
-|4.|Extension in front||||
-|5.|Microcontroller||||
-|6.|Sensor||||
-|7.|Actuator||||
-|8.|LED Bulbs||||
-|9.|Buzzer||||
-|10.|Stand for DC Motor||||
-|11.|Breadboard||||
-|12.|Jumper wires||||
+|4.|Microcontroller||||
+|5.|Sensor||||
+|6.|Actuator||||
+|7.|LED Bulbs||||
+|8.|Buzzer||||
+|9.|Stand for DC Motor||||
+|10.|Breadboard||||
+|11.|Jumper wires||||
