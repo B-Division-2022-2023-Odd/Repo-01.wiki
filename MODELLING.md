@@ -3,6 +3,8 @@
 ![sc mechanism](https://user-images.githubusercontent.com/119512582/212528968-40174f91-7c02-4b8b-80d7-d4e2cb2354dd.png)
 
 # Motion Unit 
+![motor](https://user-images.githubusercontent.com/119523295/212539286-2a38e456-16ce-48e0-8a22-b8a67cf55b94.png)
+
 # Circuit Diagram
 ![Editing Components](https://user-images.githubusercontent.com/119592875/212462060-7ff75cc1-1aad-410f-8536-2fd622411acd.png)
 
