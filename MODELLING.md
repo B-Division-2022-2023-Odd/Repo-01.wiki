@@ -11,3 +11,21 @@
 
 
 # Bill of Materials
+|Sl No.|Part name|Material used|Description|Quantity required|
+|------|---------|-------------|-----------|------------------|
+|1.|Box side with top and base||||
+|2.|Hollow storage box||||
+|3.|For connecting parts:-|
+|   |L clamps||||
+ |  |Hinges||||
+ |  |Screws||||
+ |  |Nuts and Washes||||
+|4.|Extension in front||||
+|5.|Microcontroller||||
+|6.|Sensor||||
+|7.|Actuator||||
+|8.|LED Bulbs||||
+|9.|Buzzer||||
+|10.|Stand for DC Motor||||
+|11.|Breadboard||||
+|12.|Jumper wires||||
