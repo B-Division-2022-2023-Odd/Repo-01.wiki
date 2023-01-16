@@ -9,6 +9,11 @@
 ![Editing Components](https://user-images.githubusercontent.com/119592875/212462060-7ff75cc1-1aad-410f-8536-2fd622411acd.png)
 
 # Flowchart
+![image](https://user-images.githubusercontent.com/119512582/212651888-4685f972-3360-4d46-aed8-a66fc908b4c6.png)
+
+![image](https://user-images.githubusercontent.com/119512582/212651757-4dffcef7-3402-45a3-b660-34041eed87da.png)
+![image](https://user-images.githubusercontent.com/119512582/212658489-550a50e3-4a89-4a99-9305-3b72c87f9991.png)
+
 
 
 # Bill of Materials
