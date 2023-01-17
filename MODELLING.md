@@ -6,7 +6,10 @@
 ![motor](https://user-images.githubusercontent.com/119523295/212539286-2a38e456-16ce-48e0-8a22-b8a67cf55b94.png)
 
 # Circuit Diagram
+
+![2023-01-17 (1)](https://user-images.githubusercontent.com/119512582/212944860-ca38715b-e5e0-4537-b4da-3864ead163e8.png)
 ![Editing Components](https://user-images.githubusercontent.com/119592875/212462060-7ff75cc1-1aad-410f-8536-2fd622411acd.png)
+![2023-01-17](https://user-images.githubusercontent.com/119512582/212945154-bc2c1b8d-e91e-4ede-b450-2571c97fc300.png)
 
 # Flowchart
 ![image](https://user-images.githubusercontent.com/119512582/212651888-4685f972-3360-4d46-aed8-a66fc908b4c6.png)
