@@ -7,6 +7,7 @@
 
 # Circuit Diagram
 
+![2023-01-18](https://user-images.githubusercontent.com/119512582/213195139-9d98b9db-70d2-441f-bfd8-d01bfb188db6.png)
 
 ![Editing Components](https://user-images.githubusercontent.com/119592875/212462060-7ff75cc1-1aad-410f-8536-2fd622411acd.png)
 ![2023-01-17](https://user-images.githubusercontent.com/119512582/212945154-bc2c1b8d-e91e-4ede-b450-2571c97fc300.png)
